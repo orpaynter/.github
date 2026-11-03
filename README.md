@@ -10,6 +10,18 @@ Product in one line: **ClaimFlow** — intake → evidence-linked draft → huma
 
 ---
 
+## O³ recursive completion checkpoint (2026-11-03)
+
+OrPaynter is **one governed operating system**: intelligence (AGSI), orchestration (AIA), bounded workers, evidence/DecisionPackages, TRAE authorization, ORPA human control, ClaimFlow application, independently verified receipts, outcome reconciliation and bounded learning. Historic suppliers remain evidence/recovery sources until promoted.
+
+**O³ = O¹ component proof → O² integration proof → O³ full customer outcome proof.** Each failed gate opens a bounded child repair that can close only by evidence; then its result returns to the parent. No new architecture or portfolio resurvey unless sources truly change.
+
+**Recorded commercial reality, 2026-11-03:** Stripe catalog and prices exist, but inspected hosted Payment Links are all inactive; the website currently offers inquiries rather than a verified self-service checkout and provisioning flow. Customer purchase/access/delivery and full GACC acceptance are **not proven**. [GACC #128](https://github.com/orpaynter/AIA/issues/128) remains **RED/BLOCKED**.
+
+[Canonical public portfolio](https://github.com/orpaynter/me) · [Completion SOP](https://app.notion.com/p/40bee5ad658181e3ad60d90490dd54a9) · [Canonical Spine](https://app.notion.com/p/5855705244644172931a597314222d1a).
+
+---
+
 ## Canonical direction
 
 Private / production-scoped foundations. These are the four repositories that matter for Wave 1.
