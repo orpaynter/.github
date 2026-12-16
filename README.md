@@ -6,13 +6,13 @@ Company GitHub face: [github.com/Orpaynter-Inc](https://github.com/Orpaynter-Inc
 Founder login: [github.com/orpaynter](https://github.com/orpaynter).  
 Public founder map: [orpaynter/me](https://github.com/orpaynter/me).
 
-Product in one line: **ClaimFlow** — intake → evidence-linked draft → human approval → locked Decision Package. **AI drafts. Humans govern. Proof matters.**
+Product in one line: **ZeroQ** — intake → evidence-linked draft → human approval → locked Decision Package. **AI drafts. Humans govern. Proof matters.**
 
 ---
 
 ## O³ recursive completion checkpoint (2026-11-03)
 
-OrPaynter is **one governed operating system**: intelligence (AGSI), orchestration (AIA), bounded workers, evidence/DecisionPackages, TRAE authorization, ORPA human control, ClaimFlow application, independently verified receipts, outcome reconciliation and bounded learning. Historic suppliers remain evidence/recovery sources until promoted.
+OrPaynter is **one governed operating system**: intelligence (AGSI), orchestration (AIA), bounded workers, evidence/DecisionPackages, TRAE authorization, ORPA human control, ZeroQ application, independently verified receipts, outcome reconciliation and bounded learning. Historic suppliers remain evidence/recovery sources until promoted.
 
 **O³ = O¹ component proof → O² integration proof → O³ full customer outcome proof.** Each failed gate opens a bounded child repair that can close only by evidence; then its result returns to the parent. No new architecture or portfolio resurvey unless sources truly change.
 
@@ -29,9 +29,9 @@ Private / production-scoped foundations. These are the four repositories that ma
 | Repo | Role | Do not confuse with |
 |---|---|---|
 | [AIA](https://github.com/orpaynter/AIA) | Backend authority layer. FastAPI foundation, intelligence services, Decision Package logic, and human-gate controls. | Older `agsi_v2` folders, local dumps, or generic AI backends. |
-| [claimflow](https://github.com/orpaynter/claimflow) | Shared claim operating flow: case state machine, Intake Foreman, TRAE/AIA gates, and portable proof. | Marketing copy, visual-only ClaimFlow pages, or old overlay sites. |
+| [claimflow](https://github.com/orpaynter/claimflow) | Shared claim operating flow: case state machine, Intake Foreman, TRAE/AIA gates, and portable proof. | Marketing copy, visual-only ZeroQ pages, or old overlay sites. |
 | [orpa](https://github.com/orpaynter/orpa) | Governed operator console. Identity-bound approve/reject, fail-closed posture, payments disabled. | Generic agent consoles or autonomous operators. |
-| [orpaynter-web](https://github.com/orpaynter/orpaynter-web) | Public product and verification surface. ClaimFlow site, `/record`, `/arena`, synthetic proving ground. | `website`, Nexus spaces, starter sites, or unverifiable landing pages. |
+| [orpaynter-web](https://github.com/orpaynter/orpaynter-web) | Public product and verification surface. ZeroQ site, `/record`, `/arena`, synthetic proving ground. | `website`, Nexus spaces, starter sites, or unverifiable landing pages. |
 
 ---
 
@@ -78,4 +78,4 @@ They are not original OrPaynter products unless explicitly promoted into the can
 3. Treat `/record`, `/arena`, synthetic bundles, and portable verification scripts as **synthetic / machine proof** until a real human verifies a real job.
 4. Do not auto-approve.
 5. Do not claim customer production from HTTP 200.
-6. If files disagree: company identity wins on who we are; AIA + ClaimFlow win on what the product does; a real job plus tests win on what works; the newest PDF or demo never wins by default.
+6. If files disagree: company identity wins on who we are; AIA + ZeroQ win on what the product does; a real job plus tests win on what works; the newest PDF or demo never wins by default.
